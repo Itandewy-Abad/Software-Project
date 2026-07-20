@@ -1,0 +1,22 @@
+.container {
+  max-width: 600px; /* Ancho máximo del contenedor */
+}
+
+form {
+  max-width: 400px; /* Limitar ancho del formulario */
+  margin: 0 auto; /* Centrar el formulario */
+}
+
+label {
+  font-size: 0.875rem; /* Reducir tamaño de las etiquetas */
+}
+
+input, select, textarea {
+  font-size: 0.875rem; /* Reducir tamaño de los campos */
+  padding: 0.25rem; /* Reducir relleno interno */
+}
+
+button {
+  font-size: 0.875rem; /* Reducir tamaño del texto del botón */
+  padding: 0.5rem 1rem; /* Reducir espacio en el botón */
+}
